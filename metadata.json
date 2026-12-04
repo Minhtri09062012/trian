@@ -1,0 +1,6 @@
+{
+  "name": "Thiệp Mời Kỉ Yếu 9A2",
+  "description": "Thiệp mời chụp ảnh kỉ yếu tương tác 3D của tập thể lớp 9A2 gửi tặng quý thầy cô.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
